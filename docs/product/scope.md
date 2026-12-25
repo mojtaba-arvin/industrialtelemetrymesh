@@ -12,7 +12,7 @@ This document defines capability themes and boundaries to validate. It is not a 
 
 - Access authorized device and industrial data sources.
 - Account for source-specific protocols, payloads, and connection behavior.
-- Preserve source identity and relevant connection context.
+- Preserve the originating device identifier and relevant connection context.
 - Make unsupported, unavailable, or unauthorized sources explicit.
 - Avoid selecting a protocol, vendor, runtime, or connectivity technology in this document.
 
