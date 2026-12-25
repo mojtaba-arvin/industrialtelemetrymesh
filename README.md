@@ -1,18 +1,50 @@
-# GitHub Repository Bootstrap
+# IndustrialTelemetryMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Shared industrial telemetry capability for device connectivity and time-series ingestion and normalization, including protocol adapters, timestamps, units, asset identity, quality flags, retention, and edge connectivity.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Industrial environments contain devices and systems that expose operational data through different interfaces and conventions. Telemetry may need to be collected, timestamped, associated with the relevant asset, normalized into consistent units, and qualified for quality before downstream applications can use it reliably.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+IndustrialTelemetryMesh describes a reusable capability concept for device connectivity and industrial time-series ingestion and normalization.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Capability areas to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Device connectivity:** support access to authorized device and industrial data sources.
+- **Protocol adapters:** normalize source-specific communication and payload differences at a reusable boundary.
+- **Time-series ingestion:** collect and preserve time-indexed telemetry observations.
+- **Timestamp and unit normalization:** make time and measurement semantics explicit and consistent.
+- **Asset identity:** relate observations to the relevant device or industrial asset.
+- **Quality flags and provenance:** preserve quality, source, and transformation context.
+- **Retention and edge connectivity:** explore operational requirements for retaining telemetry and connecting edge environments.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are capability areas to validate, not claims that interoperability, ingestion performance, data quality, scalability, or adoption have been demonstrated.
+
+## Product boundaries still to validate
+
+The concept focuses on device connectivity and telemetry ingestion/normalization. It is not described as a complete IoT application platform, a message broker, a diagnostic system, or an equipment-control system.
+
+Diagnosis, control, domain policy, and regulated outcomes remain the responsibility of consuming applications and their accountable owners. This repository's working identity does not decide whether the capability should be distributed as a package, SDK, adapter, service, or another form.
+
+Ownership, concrete consumers, a stable versioned contract, supported runtimes, compatibility, conformance, and distribution remain open for validation.
+
+## Product documentation
+
+- [Capability overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No protocol/vendor selection, data schema, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not IndustrialTelemetryMesh product functionality.
 
 ## Why this exists
 
